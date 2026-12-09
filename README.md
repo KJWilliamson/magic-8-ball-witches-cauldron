@@ -14,7 +14,7 @@ https://magic-8-ball-witches-cauldron.netlify.app/
 
 ## Screenshot
 
-[Screenshot of the live site (PDF)](screenshot.pdf)
+See the live page: https://magic-8-ball-witches-cauldron.netlify.app/
 
 ## Files
 
